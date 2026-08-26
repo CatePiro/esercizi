@@ -1,0 +1,34 @@
+curl --location 'http://localhost:8090/Calculator/api/operations/sum' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: JSESSIONID=A2A72258AD69BD4ACD35062926251F7C' \
+--data '{
+    "numbers": [-10, 50.75]
+}'
+
+curl --location 'http://localhost:8090/Calculator/api/operations/subtraction' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: JSESSIONID=A2A72258AD69BD4ACD35062926251F7C' \
+--data '{
+    "numbers": [20, 45]
+}'
+
+curl --location 'http://localhost:8090/Calculator/api/operations/multiply' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: JSESSIONID=A2A72258AD69BD4ACD35062926251F7C' \
+--data '{
+    "numbers": [2.5, 30]
+}'
+
+curl --location 'http://localhost:8090/Calculator/api/operations/division' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: JSESSIONID=A2A72258AD69BD4ACD35062926251F7C' \
+--data '{
+    "numbers": [10, 0.5]
+}'
+
+curl --location 'http://localhost:8090/Calculator/api/operations/division' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: JSESSIONID=A2A72258AD69BD4ACD35062926251F7C' \
+--data '{
+    "numbers": [10, 0]
+}'
