@@ -1,0 +1,6 @@
+curl --location 'http://localhost:8090/005-exercise-tracker/api/users' \
+--header 'Content-Type: application/json' \
+--data '{
+    "username": "user1"
+}'
+
